@@ -1,0 +1,83 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="112" y1="84" x2="1454" y2="814" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="0.42" stop-color="#10243B"/>
+      <stop offset="1" stop-color="#0F3D3E"/>
+    </linearGradient>
+    <linearGradient id="accentA" x1="250" y1="200" x2="740" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF8A3D"/>
+      <stop offset="1" stop-color="#FFD166"/>
+    </linearGradient>
+    <linearGradient id="accentB" x1="1020" y1="160" x2="1360" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#46C2CB"/>
+      <stop offset="1" stop-color="#6EE7B7"/>
+    </linearGradient>
+    <filter id="blurA" x="0" y="0" width="1600" height="900" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" rx="32" fill="url(#bg)"/>
+
+  <g filter="url(#blurA)" opacity="0.7">
+    <circle cx="1240" cy="180" r="150" fill="#46C2CB"/>
+    <circle cx="340" cy="730" r="180" fill="#FF8A3D"/>
+    <circle cx="1500" cy="780" r="120" fill="#6EE7B7"/>
+  </g>
+
+  <rect x="64" y="64" width="1472" height="772" rx="28" fill="white" fill-opacity="0.04" stroke="white" stroke-opacity="0.08"/>
+  <rect x="104" y="112" width="560" height="46" rx="23" fill="#F97316" fill-opacity="0.16" stroke="#FDBA74" stroke-opacity="0.5"/>
+  <text x="130" y="142" fill="#FFD9B5" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="1.5">RESEARCH PROTOTYPE · RL SIMULATION · MULTIMODAL TOOLING</text>
+
+  <text x="104" y="270" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700">
+    Tendon Driven Hand
+  </text>
+  <text x="104" y="358" fill="white" font-family="Georgia, 'Times New Roman', serif" font-size="88" font-weight="700">
+    RL Environment
+  </text>
+
+  <text x="108" y="442" fill="#C7D2FE" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="500">
+    Coupled tendon actuation, antagonistic control, pose tracking,
+  </text>
+  <text x="108" y="484" fill="#C7D2FE" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="500">
+    and a clean public scaffold for future Xiaomi momo API workflows.
+  </text>
+
+  <g opacity="0.95">
+    <path d="M104 592H566" stroke="url(#accentA)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M104 646H488" stroke="url(#accentB)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M104 700H534" stroke="#E2E8F0" stroke-opacity="0.72" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(900 170)">
+    <rect x="0" y="0" width="520" height="520" rx="36" fill="#07111F" fill-opacity="0.42" stroke="white" stroke-opacity="0.12"/>
+
+    <path d="M128 350C160 296 196 250 236 216C264 192 292 176 324 168C344 164 366 164 388 172" stroke="url(#accentA)" stroke-width="10" stroke-linecap="round"/>
+    <path d="M120 384C152 334 192 288 236 252C276 220 312 204 352 198C382 194 412 200 440 216" stroke="#F8FAFC" stroke-opacity="0.9" stroke-width="6" stroke-linecap="round"/>
+
+    <circle cx="128" cy="350" r="16" fill="#FFD166"/>
+    <circle cx="236" cy="216" r="16" fill="#FFD166"/>
+    <circle cx="324" cy="168" r="16" fill="#FFD166"/>
+    <circle cx="388" cy="172" r="16" fill="#FFD166"/>
+
+    <path d="M160 382L220 306L300 264L384 272L444 338" stroke="url(#accentB)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M180 428L236 356L316 326L398 342L452 406" stroke="#6EE7B7" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="160" cy="382" r="18" fill="#46C2CB"/>
+    <circle cx="220" cy="306" r="18" fill="#46C2CB"/>
+    <circle cx="300" cy="264" r="18" fill="#46C2CB"/>
+    <circle cx="384" cy="272" r="18" fill="#46C2CB"/>
+    <circle cx="444" cy="338" r="18" fill="#46C2CB"/>
+
+    <path d="M92 112H448" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+    <path d="M92 448H448" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+    <path d="M92 112V448" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+    <path d="M448 112V448" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+
+    <text x="96" y="84" fill="#C7D2FE" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1.4">TENDON COUPLING MAP</text>
+    <text x="92" y="480" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="500">6 tendon channels · 4 joints · antagonistic structure · extensible task layer</text>
+  </g>
+
+  <text x="106" y="790" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="1.2">PUBLIC REPOSITORY SCAFFOLD FOR DEXTEROUS HAND SIMULATION RESEARCH</text>
+</svg>
